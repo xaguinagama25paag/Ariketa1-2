@@ -1,0 +1,21 @@
+﻿<Window x:Class="Ariketa1_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ariketa1_2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button Content="frase1" HorizontalAlignment="Left" Height="62" Margin="56,125,0,0" VerticalAlignment="Top" Width="190" Name="frase1" Click="union"/>
+        <Button Content="frase2" HorizontalAlignment="Center" Height="62" Margin="0,125,0,0" VerticalAlignment="Top" Width="190" IsEnabled="False" Name="frase2" Click="union"/>
+        <Button Content="frase3" HorizontalAlignment="Left" Height="62" Margin="548,125,0,0" VerticalAlignment="Top" Width="190" IsEnabled="False" Name="frase3" Click="union"/>
+        <Button Content="frase4" HorizontalAlignment="Left" Height="62" Margin="56,217,0,0" VerticalAlignment="Top" Width="190" IsEnabled="False" Name="frase4" Click="union"/>
+        <Button Content="Unir" HorizontalAlignment="Left" Height="62" Margin="548,217,0,0" VerticalAlignment="Top" Width="190" IsEnabled="False" Name="unir" Click="union"/>
+        <Button Content="frase5" HorizontalAlignment="Center" Height="62" Margin="0,217,0,0" VerticalAlignment="Top" Width="190" IsEnabled="False" Name="frase5" Click="union"/>
+        <Button Content="limpiar" HorizontalAlignment="Left" Height="39" Margin="56,311,0,0" VerticalAlignment="Top" Width="682" Name="limpiar" Click="limpia"/>
+        <Button Content="salir" HorizontalAlignment="Left" Height="39" Margin="56,376,0,0" VerticalAlignment="Top" Width="682" Name="salir" Click="sal"/>
+        <TextBox HorizontalAlignment="Left" Height="39" Margin="56,39,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="682" Name="text"/>
+
+    </Grid>
+</Window>
